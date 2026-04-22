@@ -1,4 +1,5 @@
-# 🧠 TinyML Neonatal Jaundice Detection
+# TinyML Neonatal Jaundice Detection
+<img width="1536" height="1024" alt="tinymlimage" src="https://github.com/user-attachments/assets/46bec339-5788-4749-87a2-14a59265b543" />
 
 A TinyML-based system for **early prediction of neonatal jaundice** using deep learning and embedded systems.
 
